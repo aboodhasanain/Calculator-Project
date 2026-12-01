@@ -1,25 +1,25 @@
-# 🧮 Calculator Project
+# Calculator Project
 
 A simple command-line calculator written in Python. It can add, subtract, multiply and divide, and it lets you keep calculating with your last result, just like a real pocket calculator.
 
 ---
 
-## ✨ Features
+## Features
 
-- ➕ Addition, ➖ subtraction, ✖️ multiplication and ➗ division
-- 🔁 Keep going with your previous result, or start a fresh calculation
-- 🎨 A fun ASCII art calculator logo when the program starts
-- 🐍 Pure Python, no extra libraries to install
+- Addition, subtraction, multiplication and division
+- Keep going with your previous result, or start a fresh calculation
+- A fun ASCII art calculator logo when the program starts
+- Pure Python, no extra libraries to install
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 - [Python 3](https://www.python.org/downloads/) (version 3.6 or newer)
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. **Clone the repository**
 
@@ -43,7 +43,7 @@ A simple command-line calculator written in Python. It can add, subtract, multip
 
 ---
 
-## 🕹️ How to Use
+## How to Use
 
 1. Enter the **first number**.
 2. Pick an **operation**: `+`, `-`, `*` or `/`.
@@ -55,7 +55,7 @@ A simple command-line calculator written in Python. It can add, subtract, multip
 
 ---
 
-## 💻 Example
+## Example
 
 ```text
 What's the first number?: 5
@@ -80,18 +80,18 @@ What's the first number?:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Calculator-Project/
 ├── main.py     # The calculator: math functions and the main program loop
 ├── art.py      # The ASCII art logo shown at startup
-└── README.md   # You are reading it 🙂
+└── README.md   # Project documentation
 ```
 
 ---
 
-## 💡 Good to Know
+## Good to Know
 
 - Enter **whole numbers** only (for example `7`, not `7.5`).
 - Division always gives a decimal result (for example `16 / 4 = 4.0`).
@@ -100,6 +100,6 @@ Calculator-Project/
 
 ---
 
-## 👤 Author
+## Author
 
 Made by [aboodhasanain](https://github.com/aboodhasanain).
