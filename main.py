@@ -43,3 +43,7 @@ while c != 0:
         if dictionary[i] == operation_choice:
             a = operation_choice
     user_to_continue_choice = input(f"{n1} {a} {n2} = {all_cond_result()}\nType 'y' to continue calculating with {all_cond_result()}, or type 'n' to start a new calculation: ")
+    if user_to_continue_choice == "y":
+        n1 = all_cond_result()
+    else:
+        n1 = int(input("What's the first number?: "))
